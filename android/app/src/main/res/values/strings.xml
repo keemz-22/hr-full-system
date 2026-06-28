@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TWAAI HR</string>
+    <string name="title_activity_main">TWAAI HR</string>
+    <string name="package_name">com.twaai.hr</string>
+    <string name="custom_url_scheme">com.twaai.hr</string>
+</resources>
